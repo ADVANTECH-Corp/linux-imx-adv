@@ -23,6 +23,8 @@ for new Advantech development on top of the NXP i.MX kernel.
 
 Create every Advantech branch from the current NXP `lf-6.18.y` branch.
 The branch naming convention is `adv_<version>`.
+Release tags use the NXP BSP format
+`lf-<kernel-version>-<bsp-version>`; for example, `lf-6.18.20-2.0.0`.
 
 Example: create `adv_6.18.20_2.0.0`.
 
