@@ -8,6 +8,7 @@ for new Advantech development on top of the NXP i.MX kernel.
 | Branch | Description |
 |---|---|
 | `lf-6.18.y` | NXP `lf-6.18.y`, imported unchanged (default branch) |
+| `adv_<version>` | Advantech BSP branch created from the current NXP `lf-6.18.y` commit |
 | `main` | This README only |
 
 ## Origin
@@ -17,6 +18,25 @@ for new Advantech development on top of the NXP i.MX kernel.
 | Upstream | https://github.com/nxp-imx/linux-imx |
 | Released BSP sources | https://github.com/ADVANTECH-Corp/linux-imx |
 | Base branch | `lf-6.18.y` |
+
+## Release branch SOP
+
+Create every Advantech branch from the current NXP `lf-6.18.y` branch.
+The branch naming convention is `adv_<version>`.
+
+Example: create `adv_6.18.20_2.0.0`.
+
+```bash
+cd linux-imx
+
+git remote add adv https://github.com/ADVANTECH-Corp/linux-imx-adv.git
+
+git fetch origin lf-6.18.y
+
+git branch adv_6.18.20_2.0.0 origin/lf-6.18.y
+
+git push --set-upstream adv adv_6.18.20_2.0.0
+```
 
 ## Contributing
 
