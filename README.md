@@ -37,9 +37,9 @@ git branch adv_6.18.20_2.0.0 origin/lf-6.18.y
 
 git push --set-upstream adv adv_6.18.20_2.0.0
 
-git tag -a adv_6.18.20_2.0.0 -m "Advantech 6.18.20-2.0.0"
+git tag -a lf-6.18.20-2.0.0 -m "Advantech 6.18.20-2.0.0"
 
-git push adv refs/tags/adv_6.18.20_2.0.0
+git push adv refs/tags/lf-6.18.20-2.0.0
 ```
 
 ## Contributing
