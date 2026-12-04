@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Copyright 2026 Advantech
+ *
+ * Maintained by: Advantech RISC Software Team
+ *
+ * Remove or disable NXP EVK resources that are not shared by
+ * AOM-2522 A1. Keep EVK resource removal separate from future
+ * AOM-2522 board-specific device-tree additions.
+ */
