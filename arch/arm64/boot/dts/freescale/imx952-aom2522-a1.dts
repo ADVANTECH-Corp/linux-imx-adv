@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Copyright 2026 Advantech
+ */
+
+#include "imx952-evk.dts"
+
+/ {
+	model = "Advantech AOM-2522 A1 board";
+};
+
+/*
+ * Remove or disable NXP EVK resources that are not shared by AOM-2522.
+ * Keep EVK resource removal separate from future board-specific additions.
+ */
+#include "imx952-aom2522-a1-difference.dtsi"
