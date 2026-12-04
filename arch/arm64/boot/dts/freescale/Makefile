@@ -1312,6 +1312,7 @@ imx95-19x19-frdm-pro-neutron-dtbs := imx95-19x19-frdm-pro.dtb imx95-19x19-evk-ne
 dtb-$(CONFIG_ARCH_MXC) += imx95-19x19-frdm-pro-neutron.dtb
 
 dtb-$(CONFIG_ARCH_MXC) += imx952-evk.dtb
+include $(src)/imx952-aom2522-a1.mk
 dtb-$(CONFIG_ARCH_MXC) += imx952-evk-tja1104-rgmii.dtb imx952-evk-tja1104-rmii.dtb \
 			  imx952-evk-sgmii.dtb imx952-evk-netc-rpmsg.dtb
 
